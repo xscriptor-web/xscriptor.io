@@ -34,6 +34,7 @@ export default function LocaleLayoutClient({
 
   const cleanPath = pathname.replace(`/${locale}`, "").replace(/\/$/, "") || "/";
   const isHome = cleanPath === "/";
+  const isBlog = cleanPath === "/blog" || cleanPath.startsWith("/blog/");
 
   if (mode === "simple") {
     if (isHome) {
@@ -60,7 +61,7 @@ export default function LocaleLayoutClient({
       {isHome ? (
         children
       ) : (
-        <main id="main-content" className="pb-28">{children}</main>
+        <main id="main-content" className={isBlog ? "blog-main" : "pb-28"}>{children}</main>
       )}
       <ClassicControls />
     </SmoothScrollProvider>

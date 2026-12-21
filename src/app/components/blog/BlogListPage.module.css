@@ -1,0 +1,293 @@
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.filterBar {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--background) 78%, transparent);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 24px var(--card-shadow);
+  max-width: 90vw;
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.filterBar::-webkit-scrollbar {
+  display: none;
+}
+
+.filterInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--foreground);
+  font-family: var(--font-base, "EB Garamond", serif);
+  font-size: 1rem;
+  padding: 0.25rem 0.5rem;
+  min-width: 150px;
+  width: 195px;
+}
+
+.filterInput::placeholder {
+  color: var(--foreground);
+  opacity: 0.45;
+}
+
+.filterDivider {
+  width: 1px;
+  height: 24px;
+  background: var(--border);
+  flex-shrink: 0;
+}
+
+.filterPill {
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  transition: all 0.2s ease;
+  background: transparent;
+  font-family: var(--font-base, "EB Garamond", serif);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.filterPill:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.filterPillActive {
+  background: var(--primary);
+  color: var(--background);
+  border-color: var(--primary);
+}
+
+.sectionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.firstSection {
+  margin-top: 0;
+}
+
+.articleSection {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  margin-bottom: -1px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  transition: filter 0.6s ease, opacity 0.6s ease;
+}
+
+.articleBlurred {
+  filter: blur(6px);
+  opacity: 0.35;
+}
+
+.articleActive {
+  filter: blur(0);
+  opacity: 1;
+}
+
+.articleBg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.articleBgGradient {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--primary) 65%, #000) 0%,
+    #0a0a0a 100%
+  );
+}
+
+.articleOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.articleContent {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+}
+
+.articleTextBlock {
+  max-width: 36rem;
+}
+
+.textLeft {
+  margin-right: auto;
+  text-align: left;
+}
+
+.textRight {
+  margin-left: auto;
+  text-align: right;
+}
+
+.articleTitle {
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.2s ease;
+  line-height: 1.35;
+}
+
+.articleTitle:hover .wordBg {
+  color: var(--primary);
+}
+
+.articleExcerpt {
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.7;
+  margin-top: 1.5rem;
+}
+
+.articleMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+  align-items: center;
+}
+
+.justifyEnd {
+  justify-content: flex-end;
+}
+
+.metaItem {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.85);
+}
+
+.metaDot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  flex-shrink: 0;
+}
+
+.categoryPill {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--background);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.wordBg {
+  background: color-mix(in srgb, #000 55%, transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff;
+  padding: 0.1em 0.35em;
+  border-radius: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  display: inline;
+  line-height: 1.8;
+}
+
+.emptyState {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyText {
+  font-size: 1.2rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .filterBar {
+    top: 1rem;
+    padding: 0.5rem 1rem;
+    max-width: 95vw;
+    gap: 0.5rem;
+  }
+
+  .filterInput {
+    width: 100px;
+    min-width: 80px;
+    font-size: 0.9rem;
+  }
+
+  .articleSection {
+    min-height: 100vh;
+  }
+
+  .articleContent {
+    padding: 4rem 1.5rem;
+  }
+
+  .articleTextBlock {
+    max-width: 100%;
+  }
+
+  .textLeft,
+  .textRight {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .articleMeta {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .articleSection {
+    transition: none;
+  }
+
+  .articleBlurred {
+    filter: none;
+    opacity: 1;
+  }
+}
