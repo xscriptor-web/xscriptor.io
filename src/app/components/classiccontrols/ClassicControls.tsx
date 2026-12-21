@@ -85,6 +85,7 @@ export default function ClassicControls() {
 
   const links = [
     { id: "home", url: `/${locale}/?mode=classic`, labelKey: "menuHome", ariaKey: "home" },
+    { id: "blog", url: `/${locale}/blog`, labelKey: "menuBlog", ariaKey: "blog" },
     { id: "resources", url: `/${locale}/resources`, labelKey: "menuResources", ariaKey: "resources" },
     { id: "portfolio", url: `/${locale}/portfolio`, labelKey: "menuPortfolio", ariaKey: "portfolio" },
     { id: "contact", url: `/${locale}/contact`, labelKey: "menuContact", ariaKey: "contact" },

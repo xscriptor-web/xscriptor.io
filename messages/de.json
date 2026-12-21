@@ -15,7 +15,8 @@
     "contact": "Zum Kontakt",
     "xscriptor": "Zu xscriptor.com",
     "web": "Zu Web",
-    "themeToggle": "Theme wechseln"
+    "themeToggle": "Theme wechseln",
+    "blog": "Zum Blog"
   },
   "Footer": {
     "text": "Xscriptor/Dev"
@@ -2146,7 +2147,8 @@
     "menuContact": "Kontakt",
     "menuXscriptor": "Xscriptor.com",
     "simpleMode": "Einfach-Modus",
-    "classicMode": "Klassischer Modus"
+    "classicMode": "Klassischer Modus",
+    "menuBlog": "Blog"
   },
   "Portfolios": {
     "demoTitle": "Live-Demos",
@@ -2271,5 +2273,17 @@
         "xpass": "Xpass — die ideale App zum Speichern wichtiger Informationen, Passwörter und Notizen."
       }
     }
+  },
+  "BlogPage": {
+    "metadataTitle": "Blog — Dev Xscriptor",
+    "metadataDescription": "Artikel über Technologie, Forschung, Betriebssysteme und Denken von Óscar Preciado",
+    "title": "Blog",
+    "back": "Zurück zum Blog",
+    "notFound": "Artikel nicht gefunden",
+    "by": "Von {author}",
+    "readingTime": "{minutes} Min. Lesezeit",
+    "readingTimeCard": "{minutes} Min. Lesezeit",
+    "empty": "Noch keine Artikel veröffentlicht.",
+    "search": "Artikel suchen..."
   }
 }

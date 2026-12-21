@@ -79,7 +79,7 @@ npm run build
 npm run lint
 ```
 
-> The project ships both `package-lock.json` (npm — use this) and a leftover `pnpm-lock.yaml`. Install with `npm`.
+> The project uses **npm** and `package-lock.json` as its only package manager and lockfile. Do not use pnpm or yarn.
 
 ### Deploy
 
