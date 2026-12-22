@@ -89,8 +89,8 @@ export default function ClassicControls() {
     { id: "resources", url: `/${locale}/resources`, labelKey: "menuResources", ariaKey: "resources" },
     { id: "portfolio", url: `/${locale}/portfolio`, labelKey: "menuPortfolio", ariaKey: "portfolio" },
     { id: "contact", url: `/${locale}/contact`, labelKey: "menuContact", ariaKey: "contact" },
-    { id: "legal", url: `/${locale}/legal`, labelKey: "menuLegal", ariaKey: "legal" },
     { id: "xscriptor.com", url: "https://xscriptor.com", labelKey: "menuXscriptor", ariaKey: "xscriptor", external: true },
+    { id: "legal", url: `/${locale}/legal`, labelKey: "menuLegal", ariaKey: "legal" },
   ];
 
   const navT = useT("Navbar");
