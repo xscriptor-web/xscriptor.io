@@ -2409,12 +2409,11 @@
     "search": "Search articles..."
   },
   "LegalPage": {
-    "metadataTitle": "Terms, privacy, cookies & accessibility - Dev Xscriptor",
-    "metadataDescription": "Legal information from Xscriptor in a calm, clear tone: terms of use, privacy, cookies, software licences and accessibility.",
+    "metadataDescription": "Legal information from Xscriptor in a friendly tone: terms of use, privacy, cookies, software licences, AI assistance and accessibility.",
     "kicker": "XSCRIPTOR / DEV — LEGAL INFORMATION",
     "title": "Terms, privacy,",
     "titleEm": "cookies & accessibility",
-    "intro": "Hi! I'm X. Here you can read about how the site works, what data it uses (very little) and how the software I share can be used.",
+    "intro": "Hi! I'm X. Here you can read calmly how the site works, what data it uses (very little) and how the software I share may be used.",
     "updatedLabel": "Last updated",
     "updated": "December 22, 2026",
     "tocLabel": "Contents",
@@ -2424,14 +2423,14 @@
         "number": "01",
         "title": "Terms of use",
         "paragraphs": [
-          "This site is a personal portfolio and a place to share projects, notes and resources. By visiting and browsing it you accept these terms as written; if something doesn't sit right with you, you're free to simply not use it.",
+          "This site is my personal portfolio and a place to share projects, notes and resources. By visiting and browsing it you accept these terms as written; if something doesn't sit right with you, you're free to simply not use it.",
           "You can read, explore and link to the content freely. I only ask that you use it respectfully and lawfully: without trying to damage the site, overload it or access areas that aren't meant for you.",
           "Content may change whenever needed: sections, links and texts can be added, removed or reorganised. Changes apply from the moment they are published.",
-          "Links to other websites and repositories are references for further reading. I don't control those sites and can't be responsible for their content, policies or availability. I can't guarantee this site will always be online either; there may be maintenance breaks or reasons beyond my control."
+          "Links to other websites and repositories are references for further reading. I don't control those sites and can't answer for their content, policies or availability. Nor can I promise this site will always be online; there may be maintenance breaks or reasons beyond my control."
         ],
         "bullets": [
-          "Please don't use the site for unlawful activities or to harm others.",
-          "Avoid introducing harmful code, abusive automation or attempting to break security.",
+          "Please use the site respectfully and avoid unlawful activities or harm to others.",
+          "Avoid harmful code, abusive automation or attempts to break security.",
           "Respect copyright and the licences of each project."
         ]
       },
@@ -2442,9 +2441,9 @@
         "paragraphs": [
           "This site doesn't collect personal data from visitors. There are no forms, accounts, newsletters, analytics or advertising, so there's no data to store, sell or share.",
           "No profiles are built and no automated decisions are made about you. The site isn't aimed at minors.",
-          "Because the site is static, I don't run a database or application server. The hosting provider (Hostinger) may create technical access logs — IP address, date and time, browser and requested page, for example — for the security and operation of the service. I don't use them to identify you or cross-reference them with other information.",
+          "The site is static, so I don't run a database or application server. The hosting provider (Hostinger) may keep technical access logs — IP address, date and time, browser and requested page, for example — for security and service operation. I don't use them to identify you or cross-reference them with other information.",
           "To make your visit more comfortable, your browser stores a few technical preferences locally: the theme (light or dark), view mode (classic or simple) and a session flag so the loading screen isn't repeated. That information stays on your device, isn't sent to my servers, and you can clear it from your browser whenever you like.",
-          "Although I don't process personal data, if you have any questions or want to exercise your rights of access, rectification, erasure, objection, restriction or portability, you can email me at x@xscriptor.com. You can also contact the Spanish Data Protection Agency (AEPD)."
+          "If you have any questions about privacy or want to exercise your rights, email me at x@xscriptor.com and we'll sort it out calmly."
         ],
         "bullets": [
           "theme: remembers whether you prefer light or dark theme.",
@@ -2459,53 +2458,60 @@
         "paragraphs": [
           "This site uses no cookies: none of our own, none from third parties, whether technical, analytical or advertising. That's why you won't see a banner asking for permission.",
           "There are no trackers or social media pixels either.",
-          "The technical local storage mentioned in the privacy section (theme, view mode and session state) is only there to remember your interface preferences. It isn't a cookie and isn't used to identify, track or profile you. The Spanish AEPD's Cookie Guide (May 2024) treats interface personalisation cookies as exempt from consent, and we don't even use cookies here.",
-          "If I ever add cookies or equivalent technologies, I'll update this page and ask for your consent where required."
+          "The technical local storage mentioned in the privacy section (theme, view mode and session state) is only there to remember your interface preferences. It isn't a cookie and isn't used to identify, track or profile you.",
+          "If I ever add cookies or equivalent technologies, I'll tell you on this page and ask for your consent where needed."
         ],
         "bullets": [
-          "You can block or clear local storage in your browser settings; the site will continue to work normally."
+          "You can block or clear local storage in your browser settings; the site will keep working normally."
         ]
       },
       {
         "id": "software",
         "number": "04",
-        "title": "Software, licences and liability",
+        "title": "Software and licences",
         "paragraphs": [
           "The software I publish (applications, themes, libraries, tools, scripts and configurations) is open source and is distributed under the licence stated in each repository. That licence takes precedence: if anything here differs from it, the project's licence wins, so it's worth checking its LICENSE file and documentation.",
-          "Many projects are in development, testing or experimental. I therefore recommend non-commercial use or any use that can't harm you, other people or their property. They're not intended for critical production, security systems, medical devices or situations where a failure could cause damage.",
-          "The software is provided “as is” and “as available”, without guarantees that it will work perfectly, be secure or suit a particular purpose. Before using it, please test it, back up your data and supervise it in a safe environment.",
-          "As far as the law allows, I'm not liable for direct or indirect damage, data loss, lost profits, service interruptions or equipment damage resulting from use of the software or site content. This doesn't affect rights granted by mandatory law or liabilities that cannot legally be excluded.",
-          "The aim of these projects is to share knowledge and contribute to the open-source ecosystem; any other use is at the user's own risk. Suggestions and contributions are welcome in the repositories."
+          "Many projects are in development, testing or experimental. Enjoy them, test them in a safe environment and keep backups of what matters to you; if something fails, let me know and I'll take a look.",
+          "They're shared as they are, with care and as available, without promises that everything will work perfectly. The aim is to share knowledge and contribute to the open-source ecosystem; suggestions and contributions are welcome in the repositories."
+        ]
+      },
+      {
+        "id": "ai",
+        "number": "05",
+        "title": "AI assistance",
+        "compact": true,
+        "paragraphs": [
+          "Some parts of this web project's code may have been generated or reviewed with AI assistance. Review and maintenance are handled by Xscriptor."
         ]
       },
       {
         "id": "accessibility",
-        "number": "05",
+        "number": "06",
         "title": "Accessibility and usability",
         "paragraphs": [
-          "I try to make this site clear, readable and easy to use: semantic structure, keyboard navigation, visible focus, careful contrast, responsive layout, legible typography and respect for reduced-motion preferences. Simple mode also offers a lightweight version without animations or the 3D scene, so you can read comfortably.",
-          "On Spanish rules: Royal Decree 1112/2018, which transposes Directive (EU) 2016/2102, applies to public-sector websites and mobile apps. Law 11/2023, which transposes Directive (EU) 2019/882 (the European Accessibility Act), applies to certain consumer products and services — such as e-commerce, banking, transport, e-books or communication services — and also provides exemptions for microenterprises and disproportionate burden.",
-          "This site is a personal, informational portfolio: it doesn't sell products or services, has no shop or payments and doesn't provide essential services. It therefore doesn't appear to fall within the expected scope of those formal obligations. Even so, I treat accessibility as good practice and follow WCAG 2.2 AA guidelines as far as reasonably possible.",
-          "If you find an accessibility barrier or anything uncomfortable to use, I'd be grateful if you let me know at x@xscriptor.com. I'll look into it and try to improve it."
+          "I try to keep this site clear, legible and easy to use: semantic structure, keyboard navigation, visible focus, careful contrast, responsive layout, readable typography and respect for reduced-motion preferences. Simple mode also offers a lightweight version, without animations or a 3D scene, so you can read calmly.",
+          "This is a personal, informational project: I don't sell products or services and don't provide essential services. Even so, I treat accessibility as good practice and follow WCAG 2.2 AA guidelines as far as reasonable.",
+          "If you find an accessibility barrier or anything awkward to use, tell me at x@xscriptor.com. I'll review it calmly and try to improve it."
         ],
         "bullets": [
           "No pop-ups, ads or banners interrupting your reading.",
-          "Light and dark themes, plus simple mode as an animation-free alternative.",
-          "A skip-to-main-content link and alternative texts where they belong."
+          "Light and dark themes, and a simple mode with no animations.",
+          "A skip-to-content link and alternative text where appropriate."
         ]
       },
       {
         "id": "law",
-        "number": "06",
-        "title": "Governing law and contact",
+        "number": "07",
+        "title": "Questions & contact",
         "paragraphs": [
-          "These terms are governed by Spanish law. Any dispute will be submitted to the competent courts under applicable law, without prejudice to forums protecting consumers.",
-          "If you have any questions about this text, privacy, cookies, licences or accessibility, email me at x@xscriptor.com and I'll reply as soon as I can."
+          "If you have any questions about this text, privacy, cookies, licences or accessibility, email me at x@xscriptor.com and I'll reply as soon as I can.",
+          "Nothing else needed: using the site with respect and good vibes is enough. Thanks for stopping by."
         ]
       }
     ],
     "contactTitle": "Contact",
-    "contactText": "For legal, privacy, licensing or accessibility questions:",
-    "contactEmail": "x@xscriptor.com"
+    "contactText": "For legal, privacy, licence or accessibility questions:",
+    "contactEmail": "x@xscriptor.com",
+    "metadataTitle": "Terms, privacy, cookies & accessibility - Dev Xscriptor"
   }
 }

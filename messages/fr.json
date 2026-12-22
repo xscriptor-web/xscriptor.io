@@ -2409,12 +2409,11 @@
     "search": "Rechercher des articles..."
   },
   "LegalPage": {
-    "metadataTitle": "Conditions, confidentialité, cookies et accessibilité - Dev Xscriptor",
-    "metadataDescription": "Informations légales de Xscriptor avec un ton clair : conditions d'utilisation, confidentialité, cookies, licences des logiciels et accessibilité.",
+    "metadataDescription": "Informations légales de Xscriptor sur un ton convivial : conditions d'utilisation, confidentialité, cookies, licences des logiciels, assistance IA et accessibilité.",
     "kicker": "XSCRIPTOR / DEV — INFORMATIONS LÉGALES",
     "title": "Conditions, confidentialité,",
     "titleEm": "cookies et accessibilité",
-    "intro": "Salut ! Je suis X. Ici, vous pouvez lire comment fonctionne le site, quelles données il utilise (très peu) et comment utiliser les logiciels que je partage.",
+    "intro": "Salut ! Je suis X. Ici, vous pouvez lire tranquillement comment fonctionne le site, quelles données il utilise (très peu) et comment utiliser les logiciels que je partage.",
     "updatedLabel": "Dernière mise à jour",
     "updated": "22 décembre 2026",
     "tocLabel": "Sommaire",
@@ -2424,13 +2423,13 @@
         "number": "01",
         "title": "Conditions d'utilisation",
         "paragraphs": [
-          "Ce site est un portfolio personnel et un espace pour partager projets, notes et ressources. En le visitant et en naviguant, vous acceptez ces conditions telles qu'elles sont écrites ; si quelque chose ne vous convient pas, vous pouvez simplement ne pas l'utiliser.",
+          "Ce site est mon portfolio personnel et un espace pour partager projets, notes et ressources. En le visitant et en naviguant, vous acceptez ces conditions telles qu'elles sont écrites ; si quelque chose ne vous convient pas, vous pouvez simplement ne pas l'utiliser.",
           "Vous pouvez lire, explorer et partager les contenus librement. Je vous demande simplement de les utiliser avec respect et de manière licite : sans chercher à endommager le site, à le surcharger ou à accéder à des zones qui ne vous sont pas destinées.",
           "Le contenu peut évoluer quand c'est nécessaire : des sections, liens et textes peuvent être ajoutés, retirés ou réorganisés. Les changements s'appliquent dès leur publication.",
-          "Les liens vers d'autres sites et dépôts sont des références pour aller plus loin. Je ne contrôle pas ces sites et ne peux pas répondre de leur contenu, de leurs politiques ou de leur disponibilité. Je ne peux pas garantir non plus que ce site soit toujours disponible ; il peut y avoir des pauses pour maintenance ou des raisons indépendantes de ma volonté."
+          "Les liens vers d'autres sites et dépôts sont des références pour aller plus loin. Je ne contrôle pas ces sites et ne peux pas répondre de leur contenu, de leurs politiques ou de leur disponibilité. Je ne peux pas promettre non plus que ce site soit toujours disponible ; il peut y avoir des pauses pour maintenance ou des raisons indépendantes de ma volonté."
         ],
         "bullets": [
-          "Merci de ne pas utiliser le site pour des activités illicites ou pour nuire à autrui.",
+          "Merci d'utiliser le site avec respect et sans activités illicites ni nuisibles pour autrui.",
           "Évitez d'introduire du code malveillant, des automatisations abusives ou de tenter de briser la sécurité.",
           "Respectez les droits d'auteur et les licences de chaque projet."
         ]
@@ -2444,7 +2443,7 @@
           "Aucun profil n'est créé et aucune décision automatisée n'est prise à votre sujet. Le site ne s'adresse pas aux mineurs.",
           "Comme le site est statique, je n'ai ni base de données ni serveur applicatif propre. L'hébergeur (Hostinger) peut produire des journaux techniques d'accès — par exemple adresse IP, date et heure, navigateur et page demandée — pour la sécurité et le bon fonctionnement du service. Je ne les utilise pas pour vous identifier et ne les recoupe pas avec d'autres informations.",
           "Pour rendre votre visite plus agréable, votre navigateur enregistre localement quelques préférences techniques : le thème (clair ou sombre), le mode d'affichage (classique ou simple) et un indicateur de session pour ne pas répéter l'écran de chargement. Ces informations restent sur votre appareil, ne sont pas envoyées à mes serveurs et peuvent être supprimées à tout moment depuis votre navigateur.",
-          "Bien que je ne traite pas de données personnelles, pour toute question ou pour exercer vos droits d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité, vous pouvez m'écrire à x@xscriptor.com. Vous pouvez aussi vous adresser à l'Agence espagnole de protection des données (AEPD)."
+          "Pour toute question sur la confidentialité ou pour exercer vos droits, écrivez-moi à x@xscriptor.com et nous verrons cela tranquillement."
         ],
         "bullets": [
           "theme : mémorise si vous préférez le thème clair ou sombre.",
@@ -2459,8 +2458,8 @@
         "paragraphs": [
           "Ce site n'utilise pas de cookies : ni les siens, ni ceux de tiers, qu'ils soient techniques, analytiques ou publicitaires. C'est pourquoi vous ne verrez pas de bandeau demandant votre autorisation.",
           "Il n'y a pas non plus de traceurs ni de pixels de réseaux sociaux.",
-          "Le stockage local technique évoqué dans la section confidentialité (thème, mode d'affichage et état de session) sert uniquement à mémoriser vos préférences d'interface. Ce n'est pas un cookie et il n'est pas utilisé pour vous identifier, vous suivre ou établir un profil. Le Guide sur l'usage des cookies de l'AEPD (mai 2024) classe les cookies de personnalisation de l'interface parmi ceux dispensés de consentement, et ici nous n'utilisons même pas de cookies.",
-          "Si un jour j'ajoute des cookies ou des technologies équivalentes, je mettrai cette page à jour et demanderai votre consentement lorsque cela est nécessaire."
+          "Le stockage local technique évoqué dans la section confidentialité (thème, mode d'affichage et état de session) sert uniquement à mémoriser vos préférences d'interface. Ce n'est pas un cookie et il n'est pas utilisé pour vous identifier, vous suivre ou établir un profil.",
+          "Si un jour j'ajoute des cookies ou des technologies équivalentes, je vous le dirai sur cette page et demanderai votre consentement lorsque cela est nécessaire."
         ],
         "bullets": [
           "Vous pouvez bloquer ou supprimer le stockage local depuis les paramètres de votre navigateur ; le site continuera de fonctionner normalement."
@@ -2469,43 +2468,50 @@
       {
         "id": "software",
         "number": "04",
-        "title": "Logiciels, licences et responsabilité",
+        "title": "Logiciels et licences",
         "paragraphs": [
           "Les logiciels que je publie (applications, thèmes, bibliothèques, outils, scripts et configurations) sont open source et distribués sous la licence indiquée dans chaque dépôt. C'est cette licence qui prime : en cas de différence avec ce que vous lisez ici, celle du projet s'applique, d'où l'intérêt de consulter son fichier LICENSE et sa documentation.",
-          "De nombreux projets sont en développement, en test ou expérimentaux. Je recommande donc un usage non commercial ou tout usage qui ne peut pas porter préjudice à vous, à autrui ou à leurs biens. Ils ne sont pas destinés à la production critique, aux systèmes de sécurité, aux dispositifs médicaux ou aux situations où une défaillance pourrait causer des dommages.",
-          "Le logiciel est fourni « tel quel » et « selon disponibilité », sans garantie qu'il fonctionne parfaitement, qu'il soit sûr ou qu'il convienne à un usage particulier. Avant de l'utiliser, pensez à le tester, à sauvegarder vos données et à le surveiller dans un environnement sûr.",
-          "Dans la mesure permise par la loi, je décline toute responsabilité pour les dommages directs ou indirects, la perte de données, le manque à gagner, les interruptions de service ou les dommages matériels résultant de l'utilisation du logiciel ou du contenu du site. Cela n'affecte pas les droits prévus par des règles impératives ni les responsabilités qui ne peuvent légalement être exclues.",
-          "Le but de ces projets est de partager des connaissances et de contribuer à l'écosystème open source ; tout autre usage relève de la responsabilité de l'utilisateur. Les suggestions et contributions sont bienvenues dans les dépôts."
+          "De nombreux projets sont en développement, en test ou expérimentaux. Profitez-en, testez-les dans un environnement sûr et gardez des copies de ce qui vous importe ; si quelque chose ne fonctionne pas, dites-le-moi et j'y jetterai un œil.",
+          "Ils sont partagés tels quels, avec soin et selon disponibilité, sans promettre que tout fonctionnera parfaitement. Le but est de partager des connaissances et de contribuer à l'écosystème open source ; les suggestions et contributions sont bienvenues dans les dépôts."
+        ]
+      },
+      {
+        "id": "ai",
+        "number": "05",
+        "title": "Assistance IA",
+        "compact": true,
+        "paragraphs": [
+          "Certaines parties du code de ce projet web peuvent avoir été générées ou revues avec l'assistance d'une intelligence artificielle. La révision et la maintenance sont assurées par Xscriptor."
         ]
       },
       {
         "id": "accessibility",
-        "number": "05",
+        "number": "06",
         "title": "Accessibilité et utilisabilité",
         "paragraphs": [
-          "J'essaie de rendre ce site clair, lisible et facile à utiliser : structure sémantique, navigation au clavier, focus visible, contraste soigné, mise en page adaptative, typographie lisible et respect de la préférence de mouvement réduit. Le mode simple offre aussi une version légère, sans animations ni scène 3D, pour lire tranquillement.",
-          "Concernant la réglementation espagnole : le décret royal 1112/2018, qui transpose la directive (UE) 2016/2102, s'adresse aux sites web et applications du secteur public. La loi 11/2023, qui transpose la directive (UE) 2019/882 (European Accessibility Act), s'applique à certains produits et services grand public — comme le commerce électronique, la banque, les transports, les livres numériques ou les services de communication — et prévoit aussi l'exemption des microentreprises et la charge disproportionnée.",
-          "Ce site est un portfolio personnel et informatif : il ne vend ni produits ni services, n'a ni boutique ni paiements et ne fournit pas de services essentiels. Il ne semble donc pas entrer dans le champ attendu de ces obligations formelles. Malgré tout, je considère l'accessibilité comme une bonne pratique et je suis les recommandations WCAG 2.2 AA dans la mesure du raisonnable.",
-          "Si vous rencontrez une barrière d'accessibilité ou quelque chose d'inconfortable à utiliser, je vous serais reconnaissant de me le signaler à x@xscriptor.com. J'y regarderai tranquillement et j'essaierai de l'améliorer."
+          "Je m'efforce de garder ce site clair, lisible et facile à utiliser : structure sémantique, navigation au clavier, focus visible, contraste soigné, mise en page adaptative, typographie lisible et respect de la préférence de mouvement réduit. Le mode simple propose aussi une version légère, sans animations ni scène 3D, pour lire tranquillement.",
+          "Ce site est un projet personnel et informatif : je ne vends ni produits ni services et ne fournis pas de services essentiels. Je considère néanmoins l'accessibilité comme une bonne pratique et je suis les recommandations WCAG 2.2 AA dans la mesure raisonnable.",
+          "Si vous rencontrez une barrière d'accessibilité ou quelque chose d'inconfortable à utiliser, dites-le-moi à x@xscriptor.com. Je l'examinerai avec attention et essaierai de l'améliorer."
         ],
         "bullets": [
-          "Pas de fenêtres surgissantes, de publicités ni de bandeaux qui interrompent la lecture.",
-          "Thèmes clair et sombre, et mode simple comme alternative sans animations.",
-          "Un lien pour aller au contenu principal et des textes alternatifs là où ils ont leur place."
+          "Aucune fenêtre surgissante, publicité ou bandeau n'interrompt la lecture.",
+          "Thèmes clair et sombre, et un mode simple sans animations.",
+          "Lien pour aller au contenu principal et textes alternatifs là où il convient."
         ]
       },
       {
         "id": "law",
-        "number": "06",
-        "title": "Droit applicable et contact",
+        "number": "07",
+        "title": "Questions et contact",
         "paragraphs": [
-          "Ces conditions sont régies par le droit espagnol. En cas de litige, les juridictions compétentes seront celles prévues par la réglementation applicable, sans préjudice des fors protégeant les consommateurs.",
-          "Pour toute question sur ce texte, la confidentialité, les cookies, les licences ou l'accessibilité, écrivez-moi à x@xscriptor.com et je vous répondrai dès que possible."
+          "Pour toute question sur ce texte, la confidentialité, les cookies, les licences ou l'accessibilité, écrivez-moi à x@xscriptor.com et je vous répondrai dès que possible.",
+          "Rien de plus : utiliser le site avec respect et bonne humeur suffit. Merci de votre passage."
         ]
       }
     ],
     "contactTitle": "Contact",
     "contactText": "Pour toute question légale, de confidentialité, de licence ou d'accessibilité :",
-    "contactEmail": "x@xscriptor.com"
+    "contactEmail": "x@xscriptor.com",
+    "metadataTitle": "Conditions, confidentialité, cookies et accessibilité - Dev Xscriptor"
   }
 }

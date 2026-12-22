@@ -2409,12 +2409,11 @@
     "search": "Cerca articoli..."
   },
   "LegalPage": {
-    "metadataTitle": "Termini, privacy, cookie e accessibilità - Dev Xscriptor",
-    "metadataDescription": "Informazioni legali di Xscriptor con tono chiaro: condizioni d'uso, privacy, cookie, licenze del software e accessibilità.",
+    "metadataDescription": "Informazioni legali di Xscriptor con tono cordiale: condizioni d'uso, privacy, cookie, licenze del software, assistenza IA e accessibilità.",
     "kicker": "XSCRIPTOR / DEV — INFORMAZIONI LEGALI",
     "title": "Termini, privacy,",
     "titleEm": "cookie e accessibilità",
-    "intro": "Ciao! Sono X. Qui puoi leggere come funziona il sito, quali dati usa (pochissimi) e come può essere usato il software che condivido.",
+    "intro": "Ciao! Sono X. Qui puoi leggere con calma come funziona il sito, quali dati usa (pochissimi) e come può essere usato il software che condivido.",
     "updatedLabel": "Ultimo aggiornamento",
     "updated": "22 dicembre 2026",
     "tocLabel": "Contenuti",
@@ -2424,13 +2423,13 @@
         "number": "01",
         "title": "Condizioni d'uso",
         "paragraphs": [
-          "Questo sito è un portfolio personale e un luogo per condividere progetti, note e risorse. Visitandolo e navigandolo accetti queste condizioni così come sono scritte; se qualcosa non ti convince, puoi semplicemente non usarlo.",
+          "Questo sito è il mio portfolio personale e un luogo per condividere progetti, note e risorse. Visitandolo e navigandolo accetti queste condizioni così come sono scritte; se qualcosa non ti convince, puoi semplicemente non usarlo.",
           "Puoi leggere, esplorare e linkare i contenuti liberamente. Ti chiedo solo di usarli con rispetto e in modo lecito: senza cercare di danneggiare il sito, sovraccaricarlo o accedere ad aree che non ti riguardano.",
           "I contenuti possono cambiare quando serve: sezioni, link e testi possono essere aggiunti, rimossi o riorganizzati. Le modifiche valgono dal momento della pubblicazione.",
-          "I link ad altri siti e repository sono riferimenti per approfondire. Non controllo quei siti e non posso rispondere dei loro contenuti, delle loro politiche o della loro disponibilità. Non posso garantire nemmeno che questo sito sia sempre disponibile; possono esserci pause per manutenzione o cause indipendenti da me."
+          "I link ad altri siti e repository sono riferimenti per approfondire. Non controllo quei siti e non posso rispondere dei loro contenuti, delle loro politiche o della loro disponibilità. Non posso promettere nemmeno che questo sito sia sempre disponibile; possono esserci pause per manutenzione o cause indipendenti da me."
         ],
         "bullets": [
-          "Cerca di non usare il sito per attività illecite o per danneggiare altre persone.",
+          "Usa il sito con rispetto ed evita attività illecite o che danneggino altre persone.",
           "Evita di introdurre codice dannoso, automazioni abusive o di tentare di violare la sicurezza.",
           "Rispetta i diritti d'autore e le licenze di ciascun progetto."
         ]
@@ -2444,7 +2443,7 @@
           "Non vengono creati profili né prese decisioni automatiche su di te. Il sito non è rivolto a minori.",
           "Poiché il sito è statico, non ho un database né un server applicativo proprio. Il provider di hosting (Hostinger) può generare registri tecnici di accesso — ad esempio indirizzo IP, data e ora, browser e pagina richiesta — per sicurezza e funzionamento del servizio. Io non li uso per identificarti né li incrocio con altre informazioni.",
           "Per rendere la visita più comoda, il browser salva localmente alcune preferenze tecniche: il tema (chiaro o scuro), la modalità di visualizzazione (classica o semplice) e un indicatore di sessione per non ripetere la schermata di caricamento. Sono informazioni che restano sul tuo dispositivo, non vengono inviate ai miei server e puoi cancellarle quando vuoi dalle impostazioni del browser.",
-          "Anche se non tratto dati personali, per qualsiasi dubbio o per esercitare i diritti di accesso, rettifica, cancellazione, opposizione, limitazione e portabilità puoi scrivermi a x@xscriptor.com. Puoi anche rivolgerti all'Agenzia spagnola per la protezione dei dati (AEPD)."
+          "Per qualsiasi dubbio sulla privacy o per esercitare i tuoi diritti, scrivimi a x@xscriptor.com e lo vediamo con calma."
         ],
         "bullets": [
           "theme: ricorda se preferisci il tema chiaro o scuro.",
@@ -2459,8 +2458,8 @@
         "paragraphs": [
           "Questo sito non usa cookie: né propri né di terzi, né tecnici, né analitici, né pubblicitari. Per questo non vedrai un banner che chiede il permesso.",
           "Non ci sono nemmeno tracker o pixel di social network.",
-          "La memoria locale tecnica di cui parlo nella privacy (tema, modalità di visualizzazione e stato della sessione) serve solo a ricordare le tue preferenze di interfaccia. Non è un cookie e non viene usata per identificarti, seguirti o profilarti. La Guida sull'uso dei cookie dell'AEPD (maggio 2024) include i cookie di personalizzazione dell'interfaccia tra quelli esenti dal consenso, e qui non usiamo nemmeno cookie.",
-          "Se un giorno aggiungerò cookie o tecnologie equivalenti, aggiornerò questa pagina e chiederò il tuo consenso quando necessario."
+          "La memoria locale tecnica di cui parlo nella privacy (tema, modalità di visualizzazione e stato della sessione) serve solo a ricordare le tue preferenze di interfaccia. Non è un cookie e non viene usata per identificarti, seguirti o profilarti.",
+          "Se un giorno aggiungerò cookie o tecnologie equivalenti, te lo dirò in questa pagina e chiederò il tuo consenso quando necessario."
         ],
         "bullets": [
           "Puoi bloccare o cancellare la memoria locale dalle impostazioni del browser; il sito continuerà a funzionare normalmente."
@@ -2469,43 +2468,50 @@
       {
         "id": "software",
         "number": "04",
-        "title": "Software, licenze e responsabilità",
+        "title": "Software e licenze",
         "paragraphs": [
           "Il software che pubblico (applicazioni, temi, librerie, strumenti, script e configurazioni) è open source e viene distribuito con la licenza indicata in ciascun repository. È quella licenza a fare fede: se qualcosa qui fosse diverso, prevale la licenza del progetto, quindi vale la pena consultare il file LICENSE e la documentazione.",
-          "Molti progetti sono in sviluppo, in test o sono sperimentali. Per questo consiglio un uso non commerciale o qualsiasi uso che non possa causare pregiudizio a te, ad altre persone o ai loro beni. Non sono pensati per produzione critica, sistemi di sicurezza, dispositivi medici o situazioni in cui un guasto potrebbe fare danni.",
-          "Il software è fornito «così com'è» e «come disponibile», senza garanzie che funzioni perfettamente, sia sicuro o sia adatto a uno scopo particolare. Prima di usarlo, conviene provarlo, fare backup e sorvegliarlo in un ambiente sicuro.",
-          "Nella misura consentita dalla legge, non mi assumo responsabilità per danni diretti o indiretti, perdita di dati, lucro cessante, interruzioni del servizio o danni a dispositivi derivanti dall'uso del software o dei contenuti del sito. Questo non incide sui diritti previsti da norme inderogabili né sulle responsabilità che non possono essere escluse per legge.",
-          "L'idea di questi progetti è condividere conoscenza e contribuire all'ecosistema open source; ogni altro uso è a rischio di chi lo fa. Suggerimenti e contributi sono benvenuti nei repository."
+          "Molti progetti sono in sviluppo, in test o sono sperimentali. Goditeli, provateli in un ambiente sicuro e tieni copie di ciò che ti importa; se qualcosa non funziona, fammelo sapere e ci do un'occhiata.",
+          "Sono condivisi così come sono, con cura e secondo disponibilità, senza promesse che tutto funzioni alla perfezione. L'idea è condividere conoscenza e contribuire all'ecosistema open source; suggerimenti e contributi sono benvenuti nei repository."
+        ]
+      },
+      {
+        "id": "ai",
+        "number": "05",
+        "title": "Assistenza IA",
+        "compact": true,
+        "paragraphs": [
+          "Alcune parti del codice di questo progetto web possono essere state generate o riviste con l'assistenza dell'intelligenza artificiale. La revisione e la manutenzione spettano a Xscriptor."
         ]
       },
       {
         "id": "accessibility",
-        "number": "05",
+        "number": "06",
         "title": "Accessibilità e usabilità",
         "paragraphs": [
-          "Cerco di rendere questo sito chiaro, leggibile e facile da usare: struttura semantica, navigazione da tastiera, focus visibile, contrasto curato, layout adattivo, tipografia leggibile e rispetto della preferenza di movimento ridotto. La modalità semplice offre anche una versione leggera, senza animazioni né scena 3D, per leggere con calma.",
-          "Sulla normativa spagnola: il Regio Decreto 1112/2018, che recepisce la Direttiva (UE) 2016/2102, si rivolge ai siti web e alle app del settore pubblico. La Legge 11/2023, che recepisce la Direttiva (UE) 2019/882 (European Accessibility Act), si applica a determinati prodotti e servizi di consumo — come commercio elettronico, banca, trasporti, e-book o servizi di comunicazione — e prevede inoltre l'esenzione per le microimprese e l'onere sproporzionato.",
-          "Questo sito è un portfolio personale e informativo: non vende prodotti o servizi, non ha negozio né pagamenti e non fornisce servizi essenziali. Per questo non sembra rientrare nell'ambito previsto di quegli obblighi formali. Anche così, considero l'accessibilità una buona pratica e seguo le linee guida WCAG 2.2 AA per quanto ragionevolmente possibile.",
-          "Se trovi una barriera di accessibilità o qualcosa di scomodo da usare, ti sarei grato se me lo segnalassi a x@xscriptor.com. Lo guarderò con calma e cercherò di migliorarlo."
+          "Cerco di mantenere questo sito chiaro, leggibile e facile da usare: struttura semantica, navigazione da tastiera, focus visibile, contrasto curato, layout adattivo, tipografia leggibile e rispetto della preferenza di movimento ridotto. La modalità semplice offre anche una versione leggera, senza animazioni né scena 3D, per leggere con calma.",
+          "Questo è un progetto personale e divulgativo: non vendo prodotti o servizi e non presto servizi essenziali. Ciononostante, considero l'accessibilità una buona pratica e seguo le linee guida WCAG 2.2 AA nella misura ragionevole.",
+          "Se trovi una barriera di accessibilità o qualcosa di scomodo da usare, dimmelo a x@xscriptor.com. Lo rivedrò con calma e cercherò di migliorarlo."
         ],
         "bullets": [
           "Nessun pop-up, annuncio o banner che interrompa la lettura.",
-          "Tema chiaro e scuro, e modalità semplice come alternativa senza animazioni.",
+          "Tema chiaro e scuro, e modalità semplice senza animazioni.",
           "Link per saltare al contenuto principale e testi alternativi dove servono."
         ]
       },
       {
         "id": "law",
-        "number": "06",
-        "title": "Legge applicabile e contatti",
+        "number": "07",
+        "title": "Domande e contatto",
         "paragraphs": [
-          "Queste condizioni sono regolate dalla legge spagnola. In caso di controversia si farà riferimento ai giudici e tribunali competenti secondo la normativa applicabile, senza pregiudizio dei fori che tutelano i consumatori.",
-          "Per qualsiasi dubbio su questo testo, privacy, cookie, licenze o accessibilità, scrivimi a x@xscriptor.com e ti risponderò il prima possibile."
+          "Per qualsiasi dubbio su questo testo, sulla privacy, sui cookie, sulle licenze o sull'accessibilità, scrivimi a x@xscriptor.com e ti risponderò il prima possibile.",
+          "Non serve altro: usare il sito con rispetto e buon umore basta. Grazie per essere passato di qui."
         ]
       }
     ],
-    "contactTitle": "Contatti",
-    "contactText": "Per dubbi legali, privacy, licenze o accessibilità:",
-    "contactEmail": "x@xscriptor.com"
+    "contactTitle": "Contatto",
+    "contactText": "Per dubbi legali, di privacy, licenze o accessibilità:",
+    "contactEmail": "x@xscriptor.com",
+    "metadataTitle": "Termini, privacy, cookie e accessibilità - Dev Xscriptor"
   }
 }

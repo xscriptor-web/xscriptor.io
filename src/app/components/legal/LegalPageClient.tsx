@@ -10,6 +10,7 @@ type LegalSection = {
   title: string;
   paragraphs: string[];
   bullets?: string[];
+  compact?: boolean;
 };
 
 export default function LegalPageClient() {
@@ -56,7 +57,7 @@ export default function LegalPageClient() {
             <section
               key={section.id}
               id={section.id}
-              className={styles.section}
+              className={`${styles.section} ${section.compact ? styles.compact : ""}`}
               aria-labelledby={`legal-${section.id}`}
             >
               <div className={styles.sectionHead}>
