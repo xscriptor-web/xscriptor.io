@@ -16,10 +16,12 @@
     "xscriptor": "Ir a xscriptor.com",
     "web": "Ir a web",
     "themeToggle": "Cambiar tema",
-    "blog": "Ir al blog"
+    "blog": "Ir al blog",
+    "legal": "Ir a información legal"
   },
   "Footer": {
-    "text": "Xscriptor/Dev"
+    "text": "Xscriptor/Dev",
+    "legal": "Aviso legal"
   },
   "XwaProjects": {
     "pageTitle": "XWA",
@@ -84,7 +86,13 @@
     "linkXPM": "XPM / XPKG",
     "linkTerminal": "esquemas terminal",
     "moreExternal": "",
-    "classicMode": "[ modo clásico ]"
+    "classicMode": "[ modo clásico ]",
+    "blog": "blog",
+    "blogDesc": "Artículos, notas e investigación",
+    "legal": "legal",
+    "legalDesc": "Términos, privacidad y cookies",
+    "themeToggle": "Cambiar tema",
+    "changeLanguage": "Cambiar idioma"
   },
   "HomePage": {
     "heroTitle1": "Descubre la",
@@ -197,7 +205,53 @@
       "xglass": "Un tema de VS Code con efecto glassmorphism, fondos translúcidos y acentos vibrantes.",
       "oxt": "Herramientas y utilidades extendidas para el ecosistema de desarrollo Xscriptor."
     },
-    "footerCopyright": "Xscriptor/Dev"
+    "footerCopyright": "Xscriptor/Dev",
+    "kicker": "XSCRIPTOR/DEV · ECOSISTEMA OPEN SOURCE",
+    "heroScroll": "Desplázate para explorar",
+    "statOrgs": "organizaciones",
+    "statRepos": "repositorios",
+    "statAreas": "áreas",
+    "filterTools": "Herramientas",
+    "filterSystems": "Sistemas",
+    "filterWeb": "Web y seguridad",
+    "filterAi": "IA",
+    "filterLegacy": "Archivo",
+    "filterGroup": "Filtrar por categoría",
+    "searchLabel": "Buscar organizaciones y repositorios",
+    "clearSearch": "Limpiar búsqueda",
+    "resetFilters": "Restablecer filtros",
+    "emptyHint": "Prueba con otro término o elige otra categoría.",
+    "orgCount": "{count} organizaciones",
+    "repoCount": "{count} repositorios",
+    "indexTitle": "Índice del ecosistema",
+    "indexHint": "Organizaciones, un mismo lenguaje. Selecciona una para abrir su dosier de repositorios.",
+    "reposLabel": "Repositorios",
+    "openOrg": "Abrir {name} en GitHub",
+    "extendedTitle": "También en el ecosistema",
+    "extendedDesc": "Proyectos que forman parte del ecosistema X más allá de sus repositorios públicos.",
+    "ecosystemTag": "Ecosistema X",
+    "paletteLabel": "Paletas Xscriptor Colors",
+    "colophonLabel": "Colofón",
+    "backToTop": "Volver arriba",
+    "orgCountOne": "{count} organización",
+    "repoCountOne": "{count} repositorio",
+    "statRepoOne": "repositorio",
+    "searchCta": "Buscar",
+    "orbitView": "Órbita",
+    "archiveView": "Archivo",
+    "viewGroup": "Modo de vista",
+    "orgSelectorLabel": "Organizaciones del ecosistema",
+    "carouselLabel": "Repositorios de {name}",
+    "prevRepo": "Repositorio anterior",
+    "nextRepo": "Repositorio siguiente",
+    "paletteTitle": "Buscar en el atlas",
+    "paletteHint": "↑↓ navegar · Enter abrir · Esc cerrar",
+    "paletteEmpty": "Sin coincidencias",
+    "carouselHint": "Arrastra o usa ← →",
+    "contributorMaintainer": "Mantenido por {name}",
+    "contributorCollaborator": "Con la colaboración de {name}",
+    "contributorProfile": "Abrir el perfil de {name} en GitHub",
+    "openWebsite": "Abrir el sitio web de {name}"
   },
   "DevxSkillPage": {
     "borderActiveNote": "Aplicado a entradas enfocadas, elementos seleccionados y estados de navegación activos. El tono primario se funde con el borde para señalar la interactividad sin abrumar el diseño de la interfaz.",
@@ -2105,7 +2159,12 @@
     "xscriptorName": "xscriptor",
     "xscriptorDesc": "Tipografía, paletas & arquitectura de contenido",
     "samuraiSkillName": "samurai",
-    "samuraiSkillDesc": "UI de seguridad — gravedad, escaneo & patrones de exportación"
+    "samuraiSkillDesc": "UI de seguridad — gravedad, escaneo & patrones de exportación",
+    "dateLabel": "Fecha",
+    "readingLabel": "Lectura",
+    "categoriesLabel": "Categorías",
+    "authorLabel": "Autor",
+    "partLabel": "Parte"
   },
   "XcomponentsPage": {
     "heroTitle": "Xcomponents",
@@ -2148,7 +2207,8 @@
     "menuXscriptor": "Xscriptor.com",
     "simpleMode": "Modo simple",
     "classicMode": "Modo clásico",
-    "menuBlog": "Blog"
+    "menuBlog": "Blog",
+    "menuLegal": "Términos, privacidad, cookies y accesibilidad"
   },
   "Portfolios": {
     "demoTitle": "Demos en vivo",
@@ -2199,7 +2259,12 @@
       "gitnapse": "Explora Git desde una nueva perspectiva, a través de otro lente, en tu terminal.",
       "xlinux": "Ingeniería de sistemas y herramientas personalizadas. Hogar de la distribución X Linux y utilidades Rust de alto rendimiento.",
       "xwa": "XWA — ecosistema modular de análisis web.",
-      "legacy": "Desarrollos variados que permanecen como prueba de su existencia y de mi recorrido de aprendizaje."
+      "legacy": "Desarrollos variados que permanecen como prueba de su existencia y de mi recorrido de aprendizaje.",
+      "equisdots": "Escritorio completo para X Linux basado en Hyprland, Quickshell, paletas y utilidades del sistema.",
+      "xtop": "Monitor de sistema TUI multiplataforma escrito en Rust, con plugins, widgets y efectos.",
+      "kavrion": "Kavrion — framekernel independiente en Rust para x86_64 con ABI Linux, módulos KMA firmados y el núcleo de X.",
+      "rscluster": "Rust Cluster — librerías portables en Rust para información del sistema, archivos, redes, privacidad y herramientas de desarrollo.",
+      "xfetch-layers": "Capas modulares que amplían Xfetch con monitorización de red, herramientas Git, seguridad y workflows de desarrollo."
     },
     "repo": {
       "colors": {
@@ -2271,6 +2336,63 @@
         "xwa": "Proyectos heredados de XWA.",
         "xkyber_crypto": "Soluciones de cifrado post-cuántico en Flutter basadas en el algoritmo Kyber.",
         "xpass": "Xpass — la app ideal para almacenar información importante, contraseñas y notas."
+      },
+      "equisdots": {
+        "dots": "Dotfiles del escritorio Equis Dots — punto de entrada para Hyprland, Quickshell y las utilidades del sistema.",
+        "hyprland": "Configuración de Hyprland con la estética X, ajustada para la productividad y un flujo de trabajo limpio.",
+        "shell": "Barra y widgets de escritorio en Quickshell para Equis Dots.",
+        "niri": "Configuración y portabilidad del escritorio Equis Dots para el compositor Niri.",
+        "palettes": "Paletas de color curadas para el escritorio Equis Dots.",
+        "nyx": "Nyx — utilidad complementaria dentro del ecosistema Equis Dots.",
+        "theme-sync": "Sincronización de temas y paletas en todo el escritorio Equis Dots.",
+        "plugins": "Plugins que amplían el escritorio Equis Dots."
+      },
+      "xtop": {
+        "xtop": "Xtop, un monitor de sistema TUI multiplataforma moderno escrito en Rust. Inspirado en btop, usa ratatui y sysinfo para monitoreo en tiempo real.",
+        "api": "API y contratos de datos compartidos para el ecosistema XTop.",
+        "plugins": "Plugins oficiales para XTop.",
+        "effects": "Efectos visuales y animaciones para personalizar XTop.",
+        "extensions": "Extensiones que amplían las capacidades de XTop.",
+        "layouts": "Diseños y vistas alternativas para el monitor XTop.",
+        "widgets": "Widgets adicionales para construir tu propia configuración de XTop.",
+        "web": "Sitio web y documentación de XTop."
+      },
+      "kavrion": {
+        "kernel": "Kavrion: kernel de sistema operativo en Rust con ABI de userspace Linux, arranque UEFI y compatibilidad con Arch.",
+        "kernel-abi": "Contrato de ABI de userspace Linux: syscalls, errno, flags y structs repr(C).",
+        "kernel-boot": "Protocolo de arranque UEFI y tipos de transferencia BootInfo.",
+        "kernel-core": "Núcleo confiable: GDT/IDT/TSS x86_64, paginación, asignador de frames, IRQ, sincronización y tiempo.",
+        "kernel-fs": "Capa VFS y sistemas de archivos: tmpfs, ext4/btrfs de solo lectura y overlay.",
+        "kernel-net": "Pila de red: sockets, IPv4, TCP/UDP, ARP y netlink.",
+        "kernel-drivers": "Controladores de dispositivo e interfaces de firmware: PCIe, virtio, NVMe, xHCI y ACPI.",
+        "kernel-gfx": "Framebuffer, DRM/KMS, entrada y compositor por software.",
+        "kernel-libs": "Librerías puras testeables en host: ELF, texto, terminal y cpio.",
+        "kernel-user": "Runtime de userland, init, shell y compositor.",
+        "kernel-tools": "Automatización de build, imágenes, QEMU y capturas de pantalla.",
+        "kernel-packaging": "Empaquetado, initramfs, instalador e ISO para el kernel Kavrion y X Linux.",
+        "kernel-tests": "Pruebas de arranque, ABI, QEMU/OVMF y píxeles para el kernel Kavrion.",
+        "workspace": "Workspace de build que compone los repositorios y componentes del kernel Kavrion.",
+        "libs": "Librerías en incubación, independientes del kernel y reutilizables, testeadas en host.",
+        "vendor": "Dependencias externas vendorizadas para compilar Kavrion sin conexión.",
+        "mkxiso": "Constructor de ISO en vivo para Kavrion/X Linux con perfil compatible con archiso.",
+        "xpm": "Gestor de paquetes para X Linux y Kavrion.",
+        "xpm-aur": "Asistente AUR para xpm en X Linux y Kavrion.",
+        "xpkg": "Constructor de paquetes para X Linux y Kavrion."
+      },
+      "rscluster": {
+        "sinf": "Librería Rust multiplataforma para leer información del sistema: procesos, CPU, memoria, discos, componentes, GPUs, redes y usuarios.",
+        "reviewers": "Comprobaciones de salud documental en Rust puro: validadores de formato, enlaces/anclas, JSON Schema, changelog y EditorConfig.",
+        "dirrs": "Escaneo y renderizado de árboles de directorios en Rust puro: recorrido ordenado, metadatos portables, estadísticas recursivas y salida Unicode/ASCII.",
+        "netsrs": "Monitorización, inspección y revisión de red local en Rust puro: interfaces, rutas, sockets, DNS, firewall y diagnósticos.",
+        "oclunex": "Librería Rust modular para protección de la privacidad, detección de datos sensibles, salida segura en terminal y herramientas de desarrollo."
+      },
+      "xfetch-layers": {
+        "catalog": "Catálogo central de descubrimiento y enrutado de capas de Xfetch.",
+        "dev": "Kit de flujo de trabajo para desarrolladores en Xfetch.",
+        "docs": "Documentación bilingüe de las capas de Xfetch: protocolo, autoría, capas nativas y wasm, catálogos, seguridad y releases.",
+        "git": "Estado, historial e higiene de repositorios Git para Xfetch.",
+        "net": "Kit de monitorización de red local para Xfetch: interfaces, rutas, puertos, DNS, tráfico, firewall y diagnósticos.",
+        "security": "Capa de seguridad opcional para Xfetch: inventario offline, firma de informes y verificación."
       }
     }
   },
@@ -2285,5 +2407,105 @@
     "readingTimeCard": "{minutes} min lectura",
     "empty": "No hay artículos publicados aún.",
     "search": "Buscar artículos..."
+  },
+  "LegalPage": {
+    "metadataTitle": "Términos, privacidad, cookies y accesibilidad - Dev Xscriptor",
+    "metadataDescription": "Información legal de Xscriptor con un tono claro: condiciones de uso, privacidad, cookies, licencias del software y accesibilidad.",
+    "kicker": "XSCRIPTOR / DEV — INFORMACIÓN LEGAL",
+    "title": "Términos, privacidad,",
+    "titleEm": "cookies y accesibilidad",
+    "intro": "¡Hola! Soy X. Aquí puedes leer sobre cómo funciona el sitio, qué datos usa (muy pocos) y cómo puede usarse el software que comparto.",
+    "updatedLabel": "Última actualización",
+    "updated": "22 de diciembre de 2026",
+    "tocLabel": "Contenido",
+    "sections": [
+      {
+        "id": "terms",
+        "number": "01",
+        "title": "Condiciones de uso",
+        "paragraphs": [
+          "Este sitio es un portafolio personal y un lugar para compartir proyectos, notas y recursos. Al entrar y navegar por él aceptas estas condiciones tal como están escritas; si algo no encaja contigo, puedes simplemente no usarlo.",
+          "Puedes leer, explorar y enlazar el contenido con libertad. Solo te pido que lo uses con respeto y de forma lícita: sin intentar dañar el sitio, saturarlo o acceder a zonas que no te correspondan.",
+          "El contenido puede cambiar cuando haga falta: se pueden añadir, quitar o reorganizar secciones, enlaces y textos. Los cambios se aplican desde el momento en que se publican.",
+          "Los enlaces a otras webs y repositorios son referencias para ampliar información. No controlo esos sitios y no puedo responder por su contenido, sus políticas o su disponibilidad. Tampoco puedo garantizar que este sitio esté siempre disponible; puede haber pausas por mantenimiento o por causas ajenas a mí."
+        ],
+        "bullets": [
+          "Trata de no usar el sitio para actividades ilícitas o que perjudiquen a otras personas.",
+          "Evita introducir código dañino, automatizaciones abusivas o intentar romper la seguridad.",
+          "Respeta los derechos de autor y las licencias de cada proyecto."
+        ]
+      },
+      {
+        "id": "privacy",
+        "number": "02",
+        "title": "Privacidad",
+        "paragraphs": [
+          "Este sitio no recoge datos personales de quienes lo visitan. No hay formularios, cuentas, boletines, analítica ni publicidad, así que no hay datos que guardar, vender ni compartir.",
+          "Tampoco se crean perfiles ni se toman decisiones automáticas sobre ti. El sitio no está pensado para menores de edad.",
+          "Como la web es estática, no tengo base de datos ni servidor propio de aplicación. El proveedor de alojamiento (Hostinger) puede generar registros técnicos de acceso —por ejemplo, dirección IP, fecha y hora, navegador y página solicitada— por seguridad y funcionamiento del servicio. Yo no los uso para identificarte ni los cruzo con otra información.",
+          "Para que la visita sea más cómoda, tu navegador guarda localmente unas preferencias técnicas: el tema (claro u oscuro), el modo de vista (clásico o simple) y un aviso de sesión para no repetir la pantalla de carga. Es información que se queda en tu dispositivo, no se envía a mis servidores y puedes borrarla cuando quieras desde el navegador.",
+          "Aunque no trato datos personales, si tienes cualquier duda o quieres ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación o portabilidad, puedes escribirme a x@xscriptor.com. También puedes acudir a la Agencia Española de Protección de Datos (AEPD)."
+        ],
+        "bullets": [
+          "theme: recuerda si prefieres el tema claro u oscuro.",
+          "devxscriptor-view-mode: recuerda si prefieres el modo clásico o el simple.",
+          "splashShown: evita mostrar la pantalla de carga más de una vez por sesión."
+        ]
+      },
+      {
+        "id": "cookies",
+        "number": "03",
+        "title": "Cookies",
+        "paragraphs": [
+          "Este sitio no usa cookies: ni propias ni de terceros, ni técnicas, ni analíticas, ni publicitarias. Por eso no verás un banner pidiéndote permiso.",
+          "Tampoco hay rastreadores ni píxeles de redes sociales.",
+          "El almacenamiento local técnico del que hablo en la política de privacidad (tema, modo de vista y estado de la sesión) sirve solo para recordar tus preferencias de interfaz. No es una cookie y no se utiliza para identificarte, seguirte ni elaborar perfiles. La Guía sobre el uso de las cookies de la AEPD (mayo de 2024) incluye las cookies de personalización de la interfaz entre las exceptuadas del consentimiento, y aquí ni siquiera usamos cookies.",
+          "Si algún día incorporo cookies o tecnologías equivalentes, actualizaré esta página y pediré tu consentimiento cuando sea necesario."
+        ],
+        "bullets": [
+          "Puedes bloquear o borrar el almacenamiento local desde la configuración de tu navegador; el sitio seguirá funcionando con normalidad."
+        ]
+      },
+      {
+        "id": "software",
+        "number": "04",
+        "title": "Software, licencias y responsabilidad",
+        "paragraphs": [
+          "El software que publico (aplicaciones, temas, librerías, herramientas, scripts y configuraciones) es open source y se distribuye bajo la licencia que figure en cada repositorio. Esa licencia es la que manda: si hay alguna diferencia con lo que lees aquí, prevalece la del proyecto, así que merece la pena mirar su archivo LICENSE y su documentación.",
+          "Muchos proyectos están en desarrollo, en pruebas o son experimentales. Por eso te recomiendo un uso no comercial o cualquier uso que no pueda causar perjuicios a ti, a otras personas o a sus bienes. No conviene usarlos en producción crítica, sistemas de seguridad, dispositivos médicos ni en situaciones donde un fallo pudiera hacer daño.",
+          "El software se ofrece «tal cual» y «según disponibilidad», sin garantías de que funcione perfectamente, de que sea seguro o de que sirva para un fin concreto. Antes de usarlo, conviene que lo pruebes, lo respaldes y lo supervises en un entorno seguro.",
+          "Hasta donde permite la ley, no me hago responsable de daños directos o indirectos, pérdida de datos, lucro cesante, interrupciones del servicio o daños en equipos derivados del uso del software o de los contenidos del sitio. Esto no afecta a los derechos que la ley reconozca con carácter obligatorio ni a responsabilidades que no puedan excluirse legalmente.",
+          "La idea de estos proyectos es compartir conocimiento y contribuir al ecosistema open source; cualquier uso distinto es responsabilidad de quien lo hace. Las sugerencias y contribuciones son bienvenidas en los repositorios."
+        ]
+      },
+      {
+        "id": "accessibility",
+        "number": "05",
+        "title": "Accesibilidad y usabilidad",
+        "paragraphs": [
+          "Procuro que este sitio sea claro, legible y fácil de usar: estructura semántica, navegación con teclado, foco visible, contraste cuidado, diseño adaptable a distintos tamaños de pantalla, tipografía legible y respeto por la preferencia de movimiento reducido. El modo simple ofrece además una versión ligera, sin animaciones ni escena 3D, para leer el contenido con calma.",
+          "Sobre la normativa española: el Real Decreto 1112/2018, que traspone la Directiva (UE) 2016/2102, se dirige a los sitios web y aplicaciones del sector público. La Ley 11/2023, que traspone la Directiva (UE) 2019/882 (European Accessibility Act), se aplica a determinados productos y servicios de consumo —como comercio electrónico, banca, transporte, libros digitales o servicios de comunicación— y contempla además la exención de las microempresas y la carga desproporcionada.",
+          "Este sitio es un portafolio personal y divulgativo: no vende productos ni servicios, no tiene tienda ni pagos y no presta servicios esenciales. Por eso no parece encontrarse dentro del ámbito esperado de esas obligaciones formales. Aun así, me tomo la accesibilidad como una buena práctica y sigo las pautas WCAG 2.2 AA en la medida razonable.",
+          "Si encuentras alguna barrera de accesibilidad o algo que resulte incómodo de usar, te agradecería que me lo contaras en x@xscriptor.com. Lo revisaré con calma e intentaré mejorarlo."
+        ],
+        "bullets": [
+          "Sin ventanas emergentes, anuncios ni banners que interrumpan la lectura.",
+          "Modo claro y oscuro, y modo simple como alternativa sin animaciones.",
+          "Enlace para saltar al contenido principal y textos alternativos donde corresponden."
+        ]
+      },
+      {
+        "id": "law",
+        "number": "06",
+        "title": "Ley aplicable y contacto",
+        "paragraphs": [
+          "Estas condiciones se rigen por la legislación española. Si surgiera alguna controversia, se someterá a los juzgados y tribunales que resulten competentes según la normativa aplicable, sin perjuicio de los fueros que protejan a las personas consumidoras.",
+          "Si tienes cualquier duda sobre este texto, sobre privacidad, cookies, licencias o accesibilidad, escríbeme a x@xscriptor.com y te respondo lo antes posible."
+        ]
+      }
+    ],
+    "contactTitle": "Contacto",
+    "contactText": "Para dudas legales, de privacidad, licencias o accesibilidad:",
+    "contactEmail": "x@xscriptor.com"
   }
 }

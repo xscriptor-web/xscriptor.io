@@ -89,6 +89,7 @@ export default function ClassicControls() {
     { id: "resources", url: `/${locale}/resources`, labelKey: "menuResources", ariaKey: "resources" },
     { id: "portfolio", url: `/${locale}/portfolio`, labelKey: "menuPortfolio", ariaKey: "portfolio" },
     { id: "contact", url: `/${locale}/contact`, labelKey: "menuContact", ariaKey: "contact" },
+    { id: "legal", url: `/${locale}/legal`, labelKey: "menuLegal", ariaKey: "legal" },
     { id: "xscriptor.com", url: "https://xscriptor.com", labelKey: "menuXscriptor", ariaKey: "xscriptor", external: true },
   ];
 
@@ -229,7 +230,7 @@ export default function ClassicControls() {
                       rel={link.external ? "noopener noreferrer" : undefined}
                       aria-label={navT(link.ariaKey)}
                       onClick={() => setMenuOpen(false)}
-                      style={{ "--cc": `var(--cc${i + 1})` } as CSSProperties}
+                      style={{ "--cc": `var(--cc${(i % 6) + 1})` } as CSSProperties}
                       className={`${styles.menuLink} ${
                         isActive(link.url) ? styles.menuLinkActive : ""
                       }`}
@@ -243,7 +244,9 @@ export default function ClassicControls() {
                         speed={45}
                         maxIterations={6}
                         delay={i * 140 + 200}
-                        parentClassName={styles.linkText}
+                        parentClassName={`${styles.linkText} ${
+                          link.id === "legal" ? styles.linkTextCompact : ""
+                        }`}
                         encryptedClassName={styles.encrypted}
                       />
                       </a>

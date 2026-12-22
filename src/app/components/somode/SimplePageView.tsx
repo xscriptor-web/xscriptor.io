@@ -7,6 +7,8 @@ import { useViewMode } from "./ViewModeContext";
 import { useTheme } from "@/hooks/useTheme";
 import DecryptedText from "../DecryptedText";
 import { orgLinks, type OrgRepoLink } from "./orgLinks";
+import ArticleIcon from "@/app/components/xcomponents/icons/ArticleIcon";
+import type { ArticleMetadata } from "@/app/lib/articles";
 
 type Locale = "en" | "es" | "de" | "it" | "fr";
 
@@ -47,12 +49,17 @@ const timelineYears: PageItem[] = [
   { label: "Present", desc: "Full-stack & X ecosystem" },
 ];
 
-export default function SimplePageView() {
+export default function SimplePageView({
+  articles = [],
+}: {
+  articles?: ArticleMetadata[];
+}) {
   const pathname = usePathname();
   const locale = useLocale() as Locale;
   const t = useT("SimpleHome");
   const tPages = useT("SimplePages");
   const tRes = useT("Resources");
+  const tBlog = useT("BlogPage");
   const { setMode } = useViewMode();
   const { theme, toggleTheme } = useTheme();
   const [ready, setReady] = useState(false);
@@ -62,13 +69,48 @@ export default function SimplePageView() {
   const cleanPath = pathname.replace(`/${locale}`, "").replace(/\/$/, "") || "/";
   const segments = cleanPath.split("/").filter(Boolean);
   const currentPathDisplay = "~/" + (segments.length > 0 ? segments.join("/") + "/" : "");
+  const isBlogRoot = cleanPath === "/blog";
+  const blogSlug = cleanPath.startsWith("/blog/")
+    ? cleanPath.slice("/blog/".length)
+    : "";
+  const activeArticle = blogSlug
+    ? articles.find((article) => article.slug === blogSlug)
+    : undefined;
+
+  const formatDate = useCallback(
+    (dateStr: string) => {
+      const date = new Date(dateStr);
+      if (Number.isNaN(date.getTime())) return dateStr;
+      const intlLocale =
+        locale === "de"
+          ? "de-DE"
+          : locale === "it"
+            ? "it-IT"
+            : locale === "fr"
+              ? "fr-FR"
+              : locale === "en"
+                ? "en-US"
+                : "es-ES";
+      return date.toLocaleDateString(intlLocale, {
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+      });
+    },
+    [locale]
+  );
 
   const getDesc = useCallback(() => {
     if (cleanPath === "/portfolio") return t("portfolioDesc");
     if (cleanPath === "/resources") return t("resourcesDesc");
     if (cleanPath === "/contact") return t("contactDesc");
+    if (cleanPath === "/legal") return t("legalDesc");
+    if (isBlogRoot) return t("blogDesc");
+    if (activeArticle) {
+      return activeArticle.excerpt || activeArticle.description || "";
+    }
     return "";
-  }, [cleanPath, t]);
+  }, [activeArticle, cleanPath, isBlogRoot, t]);
 
   const getItems = useCallback((): PageItem[] | null => {
     if (cleanPath === "/portfolio") return timelineYears;
@@ -81,8 +123,38 @@ export default function SimplePageView() {
         { label: "WhatsApp", color: "#948ae3", desc: "contact number" },
       ];
     }
+    if (activeArticle) {
+      const items: PageItem[] = [
+        { label: tPages("dateLabel"), desc: formatDate(activeArticle.date) },
+        {
+          label: tPages("readingLabel"),
+          desc: tBlog("readingTime", {
+            minutes: String(activeArticle.readingTime),
+          }),
+        },
+      ];
+      if (activeArticle.categories?.length) {
+        items.push({
+          label: tPages("categoriesLabel"),
+          desc: activeArticle.categories.join(" · "),
+        });
+      }
+      if (activeArticle.author) {
+        items.push({
+          label: tPages("authorLabel"),
+          desc: activeArticle.author,
+        });
+      }
+      if (activeArticle.part) {
+        items.push({
+          label: tPages("partLabel"),
+          desc: String(activeArticle.part),
+        });
+      }
+      return items;
+    }
     return null;
-  }, [cleanPath]);
+  }, [activeArticle, cleanPath, formatDate, tBlog, tPages]);
 
   const getChildren = useCallback((): SubLink[] | null => {
     if (cleanPath === "/resources") return resourceChildren;
@@ -116,14 +188,19 @@ export default function SimplePageView() {
   );
 
   const isLeaf = useCallback((): boolean => {
-    const leafPaths = ["/portfolio", "/contact"];
-    return leafPaths.includes(cleanPath);
-  }, [cleanPath]);
+    const leafPaths = ["/portfolio", "/contact", "/legal"];
+    if (leafPaths.includes(cleanPath)) return true;
+    if (activeArticle && cleanPath === `/blog/${activeArticle.slug}`) {
+      return true;
+    }
+    return false;
+  }, [activeArticle, cleanPath]);
 
   const getParent = useCallback((): string => {
+    if (cleanPath.startsWith("/blog/")) return "/blog";
     if (segments.length <= 1) return "/";
     return "/" + segments.slice(0, -1).join("/");
-  }, [segments]);
+  }, [cleanPath, segments]);
 
   useEffect(() => {
     const timer = setTimeout(() => setReady(true), 100);
@@ -173,7 +250,7 @@ export default function SimplePageView() {
   const hasChildren = children && children.length > 0;
 
   return (
-    <div className="simple-home-container">
+    <div id="main-content" className="simple-home-container">
       <div className={`simple-home-content ${ready ? "fade-in" : ""}`}>
         <div className="simple-home-header">
           <span className="simple-home-title">
@@ -226,6 +303,65 @@ export default function SimplePageView() {
                   </span>
                 </div>
               ))}
+            </div>
+          )}
+
+          {isBlogRoot && (
+            <div style={{ marginTop: "0.15rem", marginBottom: "0.5rem" }}>
+              {articles.length === 0 ? (
+                <div className="tree-item tree-child">
+                  <span className="tree-prefix">└──</span>
+                  <span className="tree-label tree-more">—</span>
+                </div>
+              ) : (
+                articles.map((article, i) => (
+                  <button
+                    key={article.slug}
+                    type="button"
+                    onClick={() => handleNav(`/blog/${article.slug}`)}
+                    className="tree-item tree-item-link tree-child-item"
+                  >
+                    <span className="tree-prefix">
+                      {i < articles.length - 1 ? "├──" : "└──"}
+                    </span>
+                    <span
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "0.35rem",
+                        minWidth: 0,
+                      }}
+                    >
+                      <span
+                        style={{
+                          display: "inline-flex",
+                          opacity: 0.7,
+                          flexShrink: 0,
+                        }}
+                      >
+                        <ArticleIcon size={12} />
+                      </span>
+                      <span className="tree-label">
+                        <span style={{ fontSize: "0.8rem", fontWeight: 600 }}>
+                          {article.title}
+                        </span>
+                      </span>
+                    </span>
+                    <span className="tree-meta">
+                      <span
+                        style={{
+                          fontSize: "0.72rem",
+                          color: "var(--text-muted)",
+                          whiteSpace: "nowrap",
+                        }}
+                      >
+                        {formatDate(article.date)}
+                      </span>
+                    </span>
+                    <span className="tree-arrow">→</span>
+                  </button>
+                ))
+              )}
             </div>
           )}
 
@@ -284,13 +420,33 @@ export default function SimplePageView() {
                               className="tree-item tree-item-link tree-child-item"
                             >
                               <span className="tree-prefix">{repoPrefix}</span>
-                              <span className="tree-label">
-                                <DecryptedText text={repo.name} {...dProps} className="tree-label-text tree-external-label" parentClassName="inline" />
-                                {repoDesc && (
-                                  <span style={{ fontSize: "0.72rem", color: "var(--text-muted)", marginLeft: "0.35rem" }}>
-                                    {repoDesc}
+                              <span
+                                style={{
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  gap: "0.35rem",
+                                  minWidth: 0,
+                                }}
+                              >
+                                {repo.icon && (
+                                  <span
+                                    style={{
+                                      display: "inline-flex",
+                                      opacity: 0.7,
+                                      flexShrink: 0,
+                                    }}
+                                  >
+                                    {repo.icon}
                                   </span>
                                 )}
+                                <span className="tree-label">
+                                  <DecryptedText text={repo.name} {...dProps} className="tree-label-text tree-external-label" parentClassName="inline" />
+                                  {repoDesc && (
+                                    <span style={{ fontSize: "0.72rem", color: "var(--text-muted)", marginLeft: "0.35rem" }}>
+                                      {repoDesc}
+                                    </span>
+                                  )}
+                                </span>
                               </span>
                               <span className="tree-arrow">→</span>
                             </a>
@@ -329,6 +485,7 @@ export default function SimplePageView() {
               onClick={() => setLangOpen((v) => !v)}
               className="simple-home-btn simple-home-lang-btn"
               aria-expanded={langOpen}
+              aria-label={t("changeLanguage")}
             >
               <svg className="w-3.5 h-3.5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="10" cy="10" r="8" />
@@ -370,7 +527,7 @@ export default function SimplePageView() {
           <button
             onClick={toggleTheme}
             className="simple-home-btn simple-home-lang-btn"
-            aria-label="Toggle theme"
+            aria-label={t("themeToggle")}
           >
             {theme === "dark" ? (
               <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

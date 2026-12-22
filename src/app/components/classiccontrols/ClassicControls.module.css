@@ -526,3 +526,17 @@
     transition: none;
   }
 }
+
+
+.linkTextCompact {
+  font-size: clamp(0.98rem, 2.1vw, 1.2rem);
+  line-height: 1.35;
+  text-align: right;
+  letter-spacing: 0.005em;
+}
+
+@media (max-width: 640px) {
+  .linkTextCompact {
+    font-size: 0.95rem;
+  }
+}
