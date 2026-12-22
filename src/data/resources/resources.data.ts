@@ -1,10 +1,23 @@
-import type { ResourceRepo } from "../../types/resources/resources.types";
+import type {
+  ResourceContributor,
+  ResourceRepo,
+} from "../../types/resources/resources.types";
+
+export const resourceContributors: Record<string, ResourceContributor> = {
+  "lnn882700-code": {
+    name: "Dex_CS",
+    login: "lnn882700-code",
+    href: "https://github.com/lnn882700-code",
+    avatar: "/images/contributors/lnn882700-code.png",
+  },
+};
 
 export const resourceRepos: ResourceRepo[] = [
   {
     name: "colors",
     displayName: "Xscriptor Colors",
     href: "https://github.com/xscriptor-colors",
+    category: "themes",
     logo: "/images/orgs/xscriptor-colors/xscriptor-colors.svg",
     repos: [
       "hyprland",
@@ -26,6 +39,7 @@ export const resourceRepos: ResourceRepo[] = [
     name: "xfetch-cli",
     displayName: "Xfetch CLI",
     href: "https://github.com/xfetch-cli",
+    category: "tools",
     logo: "/images/orgs/xfetch-cli/xfetch-cli.svg",
     repos: [
       "web",
@@ -45,6 +59,7 @@ export const resourceRepos: ResourceRepo[] = [
     name: "web",
     displayName: "Xscriptor Web",
     href: "https://github.com/xscriptor-web",
+    category: "web",
     logo: "/images/orgs/xscriptor-web/xscriptor-web.svg",
     repos: ["xscriptor.io", "xscriptor.com", "art.xscriptor", "prototype", "web"],
   },
@@ -52,6 +67,7 @@ export const resourceRepos: ResourceRepo[] = [
     name: "ai",
     displayName: "Xscriptor AI",
     href: "https://github.com/xscriptor-ai",
+    category: "ai",
     logo: "/images/orgs/xscriptor-ai/xscriptor-ai.svg",
     repos: ["web", "research", "packages", "scripts", "skills", "agents"],
   },
@@ -59,6 +75,7 @@ export const resourceRepos: ResourceRepo[] = [
     name: "gitnapse",
     displayName: "Gitnapse",
     href: "https://github.com/gitnapse",
+    category: "tools",
     logo: "/images/orgs/gitnapse/gitnapse.svg",
     repos: ["gitnapse"],
   },
@@ -66,14 +83,22 @@ export const resourceRepos: ResourceRepo[] = [
     name: "xlinux",
     displayName: "X Linux",
     href: "https://github.com/equislinux",
+    website: "https://equislinux.org",
+    category: "systems",
     logo: "/images/orgs/xlnux/xlinux-light.svg",
     logoDark: "/images/orgs/xlnux/xlinux-dark.svg",
+    contributors: ["lnn882700-code"],
+    repoCredits: {
+      x: { contributor: "lnn882700-code", role: "collaborator" },
+      xpm: { contributor: "lnn882700-code", role: "collaborator" },
+    },
     repos: ["x-linux", "x-repo", "xpkg", "x", "xpm"],
   },
   {
     name: "equisdots",
     displayName: "Equis Dots",
     href: "https://github.com/equisdots",
+    category: "systems",
     logo: "/images/orgs/equisdots/equisdots-light.svg",
     logoDark: "/images/orgs/equisdots/equisdots-dark.svg",
     repos: ["dots", "hyprland", "shell", "niri", "palettes", "nyx", "theme-sync", "plugins"],
@@ -82,6 +107,7 @@ export const resourceRepos: ResourceRepo[] = [
     name: "xwa",
     displayName: "XWA",
     href: "https://github.com/xwebanalysis",
+    category: "web",
     logo: "/images/orgs/xwebanalysis/xwebanalysis-light.svg",
     logoDark: "/images/orgs/xwebanalysis/xwebanalysis-dark.svg",
     repos: [
@@ -101,6 +127,7 @@ export const resourceRepos: ResourceRepo[] = [
     name: "xtop",
     displayName: "XTop",
     href: "https://github.com/xtop-cli",
+    category: "tools",
     logo: "/images/orgs/xtop-cli/xtop-light.png",
     logoDark: "/images/orgs/xtop-cli/xtop-dark.png",
     repos: ["xtop", "api", "plugins", "effects", "extensions", "layouts", "widgets", "web"],
@@ -109,7 +136,83 @@ export const resourceRepos: ResourceRepo[] = [
     name: "legacy",
     displayName: "Xscriptor Legacy",
     href: "https://github.com/xscriptor-legacy",
+    category: "legacy",
     logo: "/images/orgs/xscriptor-legacy/xscriptor-legacy.svg",
     repos: ["xwa", "xkyber_crypto", "xpass"],
   },
+  {
+    name: "kavrion",
+    displayName: "Kavrion",
+    href: "https://github.com/kavrion",
+    website: "https://kavrion.xscriptor.io",
+    category: "systems",
+    logo: "/images/orgs/kavrion/kavrion.png",
+    logoCover: true,
+    repos: [
+      "kernel",
+      "kernel-abi",
+      "kernel-boot",
+      "kernel-core",
+      "kernel-fs",
+      "kernel-net",
+      "kernel-drivers",
+      "kernel-gfx",
+      "kernel-libs",
+      "kernel-user",
+      "kernel-tools",
+      "kernel-packaging",
+      "kernel-tests",
+      "workspace",
+      "libs",
+      "vendor",
+      "mkxiso",
+      "xpm",
+      "xpm-aur",
+      "xpkg",
+    ],
+  },
+  {
+    name: "rscluster",
+    displayName: "RSCluster",
+    href: "https://github.com/rscluster",
+    category: "tools",
+    logo: "/images/orgs/rscluster/rscluster.png",
+    logoCover: true,
+    repoCredits: {
+      oclunex: { contributor: "lnn882700-code", role: "maintainer" },
+    },
+    repos: ["sinf", "reviewers", "dirrs", "netsrs", "oclunex"],
+  },
+  {
+    name: "xfetch-layers",
+    displayName: "Xfetch Layers",
+    href: "https://github.com/xfetch-layers",
+    category: "tools",
+    logo: "/images/orgs/xfetch-layers/xfetch-layers.png",
+    logoCover: true,
+    repoCredits: {
+      security: { contributor: "lnn882700-code", role: "maintainer" },
+    },
+    repos: ["catalog", "dev", "docs", "git", "net", "security"],
+  },
 ];
+
+export const resourceOrgOrder = [
+  "kavrion",
+  "xlinux",
+  "equisdots",
+  "colors",
+  "xfetch-cli",
+  "xfetch-layers",
+  "xtop",
+  "rscluster",
+  "gitnapse",
+  "web",
+  "xwa",
+  "ai",
+  "legacy",
+];
+
+export const orderedResourceRepos = resourceOrgOrder
+  .map((name) => resourceRepos.find((org) => org.name === name))
+  .filter((org): org is ResourceRepo => Boolean(org));

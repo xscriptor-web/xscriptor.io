@@ -24,6 +24,7 @@ const dProps = {
 const internalSectionLinks = [
   { path: "", key: "home", descKey: "homeDesc" },
   { path: "/portfolio", key: "portfolio", descKey: "portfolioDesc" },
+  { path: "/blog", key: "blog", descKey: "blogDesc" },
 ] as const;
 
 const externalLinks = [
@@ -81,7 +82,7 @@ export default function SimpleHome() {
   const localeNames: Record<Locale, string> = { en: "English", es: "Español", de: "Deutsch", it: "Italiano", fr: "Français" };
 
   return (
-    <div className="simple-home-container">
+    <div id="main-content" className="simple-home-container">
       <div className={`simple-home-content ${ready ? "fade-in" : ""}`}>
         <div className="simple-home-header">
           <span className="simple-home-title">
@@ -157,12 +158,25 @@ export default function SimpleHome() {
             onClick={() => handleNav(`/${locale}/contact`)}
             className="tree-item tree-item-link"
           >
-            <span className="tree-prefix">└──</span>
+            <span className="tree-prefix">├──</span>
             <span className="tree-label">
               <DecryptedText text={t("contact")} {...dProps} className="tree-label-text" parentClassName="inline" />
             </span>
             <span className="tree-meta">
               <DecryptedText text={t("contactDesc")} {...dProps} className="tree-meta-text" parentClassName="inline" />
+            </span>
+          </button>
+
+          <button
+            onClick={() => handleNav(`/${locale}/legal`)}
+            className="tree-item tree-item-link"
+          >
+            <span className="tree-prefix">└──</span>
+            <span className="tree-label">
+              <DecryptedText text={t("legal")} {...dProps} className="tree-label-text" parentClassName="inline" />
+            </span>
+            <span className="tree-meta">
+              <DecryptedText text={t("legalDesc")} {...dProps} className="tree-meta-text" parentClassName="inline" />
             </span>
           </button>
 
@@ -205,6 +219,7 @@ export default function SimpleHome() {
               onClick={() => setLangOpen((v) => !v)}
               className="simple-home-btn simple-home-lang-btn"
               aria-expanded={langOpen}
+              aria-label={t("changeLanguage")}
             >
               <svg className="w-3.5 h-3.5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="10" cy="10" r="8" />
@@ -246,7 +261,7 @@ export default function SimpleHome() {
           <button
             onClick={toggleTheme}
             className="simple-home-btn simple-home-lang-btn"
-            aria-label="Toggle theme"
+            aria-label={t("themeToggle")}
           >
             {theme === "dark" ? (
               <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

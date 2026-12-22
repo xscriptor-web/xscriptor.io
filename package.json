@@ -29,6 +29,7 @@
     "remark-math": "^6.0.0",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
+    "three": "^0.188.0",
     "unified": "^11.0.5"
   },
   "devDependencies": {
@@ -40,6 +41,7 @@
     "@types/qrcode": "^1.5.6",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/three": "^0.188.0",
     "eslint": "^9",
     "eslint-config-next": "^16.5.3",
     "eslint-plugin-jsx-a11y": "^6.10.2",

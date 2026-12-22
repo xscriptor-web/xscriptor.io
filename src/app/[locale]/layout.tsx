@@ -5,6 +5,7 @@ import deMessages from "../../../messages/de.json";
 import itMessages from "../../../messages/it.json";
 import frMessages from "../../../messages/fr.json";
 import { I18nProvider } from "@/app/i18n-provider";
+import { getSortedArticles } from "@/app/lib/articles";
 import LocaleLayoutClient from "./LocaleLayoutClient";
 
 const allMessages = { en: enMessages, es: esMessages, de: deMessages, it: itMessages, fr: frMessages } as const;
@@ -58,9 +59,11 @@ export default async function LocaleLayout({
   const localeKey = locale as "en" | "es" | "de" | "it" | "fr";
   const messages = allMessages[localeKey] ?? allMessages.en;
 
+  const articles = getSortedArticles(localeKey);
+
   return (
     <I18nProvider locale={localeKey} messages={messages}>
-      <LocaleLayoutClient>{children}</LocaleLayoutClient>
+      <LocaleLayoutClient articles={articles}>{children}</LocaleLayoutClient>
     </I18nProvider>
   );
 }

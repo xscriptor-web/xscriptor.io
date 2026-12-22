@@ -1,6 +1,32 @@
 .footer {
-    text-align: center;
-    padding: 1.5rem 0 4rem;
-    font-size: 0.875rem;
-    color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  text-align: center;
+  padding: 1.5rem 0 4rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.separator {
+  opacity: 0.55;
+}
+
+.link {
+  color: var(--text-muted);
+  text-decoration: none;
+  border-bottom: 1px dashed color-mix(in srgb, var(--text-muted) 45%, transparent);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.link:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }

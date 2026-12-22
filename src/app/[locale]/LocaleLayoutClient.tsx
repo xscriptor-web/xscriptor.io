@@ -10,11 +10,14 @@ import ClassicControls from "@/app/components/classiccontrols/ClassicControls";
 import ErrorBoundary from "@/app/components/ErrorBoundary";
 import SplashScreen from "@/app/components/SplashScreen";
 import SmoothScrollProvider from "@/app/components/SmoothScrollProvider";
+import type { ArticleMetadata } from "@/app/lib/articles";
 
 export default function LocaleLayoutClient({
   children,
+  articles,
 }: {
   children: React.ReactNode;
+  articles: ArticleMetadata[];
 }) {
   const [splashDone, setSplashDone] = useState(false);
   const { mode } = useViewMode();
@@ -47,7 +50,7 @@ export default function LocaleLayoutClient({
     }
     return (
       <SmoothScrollProvider enabled>
-        <SimplePageView />
+        <SimplePageView articles={articles} />
       </SmoothScrollProvider>
     );
   }

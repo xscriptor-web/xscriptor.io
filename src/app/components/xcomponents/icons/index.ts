@@ -15,4 +15,6 @@ export { default as HelixIcon } from "./HelixIcon";
 export { default as HyprlandIcon } from "./HyprlandIcon";
 export { default as XclockIcon } from "./XclockIcon";
 export { default as XtopIcon } from "./XtopIcon";
+export { default as ShieldIcon } from "./ShieldIcon";
+export { default as ArticleIcon } from "./ArticleIcon";
 export type { XIconProps } from "./icons.types";

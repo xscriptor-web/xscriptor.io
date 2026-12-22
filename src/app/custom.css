@@ -722,3 +722,19 @@ p {
 .article-content .katex {
   font-size: 1.1em;
 }
+
+.tree-item-link:focus-visible,
+.simple-home-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .simple-home-content,
+  .tree-item,
+  .tree-arrow,
+  .simple-home-btn {
+    transition: none !important;
+    animation: none !important;
+  }
+}
